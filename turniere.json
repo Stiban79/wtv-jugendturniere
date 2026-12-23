@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "until": "2027-03-22",
+  "date": "2026-12-23",
+  "until": "2027-03-23",
   "rows": [
     {
       "id": "873268",
@@ -19,6 +19,18 @@
       "deadline": "2026-12-21"
     },
     {
+      "id": "879085",
+      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #03)",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "classes": [
+        "M16",
+        "W16"
+      ],
+      "city": "Werne",
+      "deadline": "2026-12-22"
+    },
+    {
       "id": "868315",
       "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
       "start": "2026-12-27",
@@ -35,18 +47,6 @@
       "deadline": "2026-12-22"
     },
     {
-      "id": "879085",
-      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #03)",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "classes": [
-        "M16",
-        "W16"
-      ],
-      "city": "Werne",
-      "deadline": "2026-12-22"
-    },
-    {
       "id": "882664",
       "name": "4. Jugend LK-Turnier TC HW Gladbeck powered by alprotop Gladbeck",
       "start": "2026-12-27",
@@ -59,34 +59,6 @@
       ],
       "city": "Gladbeck",
       "deadline": "2026-12-25"
-    },
-    {
-      "id": "847584",
-      "name": "Apotheke Lieske Cup 2027",
-      "start": "2027-01-02",
-      "end": "2027-01-04",
-      "classes": [
-        "M12",
-        "M14",
-        "M16",
-        "W12",
-        "W14",
-        "W16"
-      ],
-      "city": "Waltrop",
-      "deadline": "2026-12-28"
-    },
-    {
-      "id": "871424",
-      "name": "Bambino-Cup der Weber & Biereke Tennis Akademie im Tennis Treff Halden (WTV tennis10s Serie)",
-      "start": "2027-01-02",
-      "end": "2027-01-03",
-      "classes": [
-        "M10",
-        "W10"
-      ],
-      "city": "Hagen",
-      "deadline": "2026-12-28"
     },
     {
       "id": "868317",
@@ -115,6 +87,48 @@
       ],
       "city": "Unna",
       "deadline": "2026-12-31"
+    },
+    {
+      "id": "871424",
+      "name": "Bambino-Cup der Weber & Biereke Tennis Akademie im Tennis Treff Halden (WTV tennis10s Serie)",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "classes": [
+        "M10",
+        "W10"
+      ],
+      "city": "Hagen",
+      "deadline": "2026-12-28"
+    },
+    {
+      "id": "847584",
+      "name": "Apotheke Lieske Cup 2027",
+      "start": "2027-01-02",
+      "end": "2027-01-04",
+      "classes": [
+        "M12",
+        "M14",
+        "M16",
+        "W12",
+        "W14",
+        "W16"
+      ],
+      "city": "Waltrop",
+      "deadline": "2026-12-28"
+    },
+    {
+      "id": "879104",
+      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #04)",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "classes": [
+        "M12",
+        "M14",
+        "W12",
+        "W14"
+      ],
+      "city": "Werne",
+      "deadline": "2026-12-30"
     },
     {
       "id": "883824",
@@ -157,20 +171,6 @@
       ],
       "city": "Unna",
       "deadline": "2026-12-31"
-    },
-    {
-      "id": "879104",
-      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #04)",
-      "start": "2027-01-03",
-      "end": "2027-01-03",
-      "classes": [
-        "M12",
-        "M14",
-        "W12",
-        "W14"
-      ],
-      "city": "Werne",
-      "deadline": "2026-12-30"
     },
     {
       "id": "855484",
@@ -228,6 +228,18 @@
       "deadline": "2027-01-05"
     },
     {
+      "id": "879226",
+      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #05)",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "classes": [
+        "M16",
+        "W16"
+      ],
+      "city": "Werne",
+      "deadline": "2027-01-05"
+    },
+    {
       "id": "870270",
       "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
       "start": "2027-01-10",
@@ -241,18 +253,6 @@
         "W16"
       ],
       "city": "Hagen",
-      "deadline": "2027-01-05"
-    },
-    {
-      "id": "879226",
-      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #05)",
-      "start": "2027-01-10",
-      "end": "2027-01-10",
-      "classes": [
-        "M16",
-        "W16"
-      ],
-      "city": "Werne",
       "deadline": "2027-01-05"
     },
     {
@@ -272,6 +272,18 @@
       "deadline": "2027-01-09"
     },
     {
+      "id": "881364",
+      "name": "1. Höxter/Holzminden Junior Open U8 / U9 / U10 (WTV tennis10s Serie)",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "classes": [
+        "M10",
+        "W10"
+      ],
+      "city": "Höxter",
+      "deadline": "2027-01-13"
+    },
+    {
       "id": "870271",
       "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
       "start": "2027-01-17",
@@ -286,18 +298,6 @@
       ],
       "city": "Hagen",
       "deadline": "2027-01-12"
-    },
-    {
-      "id": "881364",
-      "name": "1. Höxter/Holzminden Junior Open U8 / U9 / U10 (WTV tennis10s Serie)",
-      "start": "2027-01-17",
-      "end": "2027-01-17",
-      "classes": [
-        "M10",
-        "W10"
-      ],
-      "city": "Höxter",
-      "deadline": "2027-01-13"
     },
     {
       "id": "848125",
@@ -328,20 +328,15 @@
       "deadline": "2027-01-20"
     },
     {
-      "id": "870279",
-      "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
+      "id": "895984",
+      "name": "1. Heine & Renner Jugendcup 2027",
       "start": "2027-01-24",
       "end": "2027-01-24",
       "classes": [
-        "M12",
-        "M14",
-        "M16",
-        "W12",
-        "W14",
-        "W16"
+        "M14"
       ],
-      "city": "Hagen",
-      "deadline": "2027-01-19"
+      "city": "Bad Driburg",
+      "deadline": "2027-01-20"
     },
     {
       "id": "886765",
@@ -350,10 +345,10 @@
       "end": "2027-01-24",
       "classes": [
         "M12",
-        "W12",
         "M14",
-        "W14",
         "M16",
+        "W12",
+        "W14",
         "W16"
       ],
       "city": "Werne",
@@ -370,6 +365,22 @@
       ],
       "city": "Werne",
       "deadline": "2027-01-20"
+    },
+    {
+      "id": "870279",
+      "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "classes": [
+        "M12",
+        "M14",
+        "M16",
+        "W12",
+        "W14",
+        "W16"
+      ],
+      "city": "Hagen",
+      "deadline": "2027-01-19"
     },
     {
       "id": "847643",
@@ -408,11 +419,11 @@
       "end": "2027-01-30",
       "classes": [
         "M12",
-        "W12",
         "M14",
+        "M16",
+        "W12",
         "W14",
-        "W16",
-        "M16"
+        "W16"
       ],
       "city": "Werne",
       "deadline": "2027-01-28"
@@ -430,18 +441,6 @@
       "deadline": "2027-01-27"
     },
     {
-      "id": "870282",
-      "name": "WTV tennis10s Serie Red / Orange / Green Cup 2027 des Bezirks Südwestfalen",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "classes": [
-        "M10",
-        "W10"
-      ],
-      "city": "Hagen",
-      "deadline": "2027-01-25"
-    },
-    {
       "id": "874830",
       "name": "2. Bad Driburger Junior Open 2027",
       "start": "2027-01-30",
@@ -453,6 +452,18 @@
       ],
       "city": "Bad Driburg",
       "deadline": "2027-01-26"
+    },
+    {
+      "id": "870282",
+      "name": "WTV tennis10s Serie Red / Orange / Green Cup 2027 des Bezirks Südwestfalen",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "classes": [
+        "M10",
+        "W10"
+      ],
+      "city": "Hagen",
+      "deadline": "2027-01-25"
     },
     {
       "id": "870370",
@@ -495,33 +506,6 @@
       "deadline": "2027-01-29"
     },
     {
-      "id": "885944",
-      "name": "R2S Sport-Alm Werne Cup Jugend",
-      "start": "2027-02-06",
-      "end": "2027-02-06",
-      "classes": [
-        "M12",
-        "W12",
-        "M14",
-        "W14"
-      ],
-      "city": "Werne",
-      "deadline": "2027-02-04"
-    },
-    {
-      "id": "870925",
-      "name": "TC Grävingholz Jugend-Winter-Ranglistenturnier",
-      "start": "2027-02-06",
-      "end": "2027-02-07",
-      "classes": [
-        "M12",
-        "M14",
-        "W14"
-      ],
-      "city": "Lünen",
-      "deadline": "2027-02-03"
-    },
-    {
       "id": "897744",
       "name": "2. TCH-U10-Winter Cup (WTV tennis10s Serie)",
       "start": "2027-02-06",
@@ -532,6 +516,31 @@
       ],
       "city": "Hamm",
       "deadline": "2027-02-03"
+    },
+    {
+      "id": "898144",
+      "name": "3. Tenniscenter Altenberge Tagesturnier powered by SWAT",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "classes": [
+        "M14"
+      ],
+      "city": "Altenberge",
+      "deadline": "2027-02-03"
+    },
+    {
+      "id": "885944",
+      "name": "R2S Sport-Alm Werne Cup Jugend",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "classes": [
+        "M12",
+        "M14",
+        "W12",
+        "W14"
+      ],
+      "city": "Werne",
+      "deadline": "2027-02-04"
     },
     {
       "id": "874829",
@@ -548,34 +557,17 @@
       "deadline": "2027-02-02"
     },
     {
-      "id": "870280",
-      "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
-      "start": "2027-02-07",
+      "id": "870925",
+      "name": "TC Grävingholz Jugend-Winter-Ranglistenturnier",
+      "start": "2027-02-06",
       "end": "2027-02-07",
       "classes": [
         "M12",
         "M14",
-        "M16",
-        "W12",
-        "W14",
-        "W16"
+        "W14"
       ],
-      "city": "Hagen",
-      "deadline": "2027-02-02"
-    },
-    {
-      "id": "877627",
-      "name": "TCN LK-Winter-Serie 2027 #2",
-      "start": "2027-02-07",
-      "end": "2027-02-07",
-      "classes": [
-        "M12",
-        "M14",
-        "W14",
-        "M16"
-      ],
-      "city": "Arnsberg",
-      "deadline": "2027-02-05"
+      "city": "Lünen",
+      "deadline": "2027-02-03"
     },
     {
       "id": "871991",
@@ -601,16 +593,34 @@
       "deadline": "2027-02-03"
     },
     {
-      "id": "848184",
-      "name": "WTV tennis10s Serie: OWL-Green-Cup U10 (Jahrg. 2017) vom 13.-14.02.2027",
-      "start": "2027-02-13",
-      "end": "2027-02-14",
+      "id": "870280",
+      "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
       "classes": [
-        "M10",
-        "W10"
+        "M12",
+        "M14",
+        "M16",
+        "W12",
+        "W14",
+        "W16"
       ],
-      "city": "Bad Salzuflen",
-      "deadline": "2027-02-07"
+      "city": "Hagen",
+      "deadline": "2027-02-02"
+    },
+    {
+      "id": "877627",
+      "name": "TCN LK-Winter-Serie 2027 #2",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "classes": [
+        "M12",
+        "M14",
+        "M16",
+        "W14"
+      ],
+      "city": "Arnsberg",
+      "deadline": "2027-02-05"
     },
     {
       "id": "837071",
@@ -629,6 +639,30 @@
       "deadline": "2027-02-09"
     },
     {
+      "id": "848184",
+      "name": "WTV tennis10s Serie: OWL-Green-Cup U10 (Jahrg. 2017) vom 13.-14.02.2027",
+      "start": "2027-02-13",
+      "end": "2027-02-14",
+      "classes": [
+        "M10",
+        "W10"
+      ],
+      "city": "Bad Salzuflen",
+      "deadline": "2027-02-07"
+    },
+    {
+      "id": "895985",
+      "name": "2. Heine & Renner Jugendcup 2027",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "classes": [
+        "M14",
+        "W16"
+      ],
+      "city": "Bad Driburg",
+      "deadline": "2027-02-10"
+    },
+    {
       "id": "870272",
       "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
       "start": "2027-02-14",
@@ -643,18 +677,6 @@
       ],
       "city": "Hagen",
       "deadline": "2027-02-09"
-    },
-    {
-      "id": "895985",
-      "name": "2. Heine & Renner Jugendcup 2027",
-      "start": "2027-02-14",
-      "end": "2027-02-14",
-      "classes": [
-        "M14",
-        "W16"
-      ],
-      "city": "Bad Driburg",
-      "deadline": "2027-02-10"
     },
     {
       "id": "847644",
@@ -697,6 +719,17 @@
       "deadline": "2027-02-18"
     },
     {
+      "id": "895986",
+      "name": "3. Heine & Renner Jugendcup 2027",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "classes": [
+        "M16"
+      ],
+      "city": "Bad Driburg",
+      "deadline": "2027-02-17"
+    },
+    {
       "id": "870273",
       "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
       "start": "2027-02-21",
@@ -725,15 +758,16 @@
       "deadline": "2027-02-17"
     },
     {
-      "id": "895986",
-      "name": "3. Heine & Renner Jugendcup 2027",
-      "start": "2027-02-21",
-      "end": "2027-02-21",
+      "id": "892844",
+      "name": "2. Sportalm Werne Kids Cup U8 / U9 / U10 (WTV tennis10s Serie)",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
       "classes": [
-        "M16"
+        "M10",
+        "W10"
       ],
-      "city": "Bad Driburg",
-      "deadline": "2027-02-17"
+      "city": "Werne",
+      "deadline": "2027-02-25"
     },
     {
       "id": "855471",
@@ -760,16 +794,18 @@
       "deadline": "2027-02-24"
     },
     {
-      "id": "892844",
-      "name": "2. Sportalm Werne Kids Cup U8 / U9 / U10 (WTV tennis10s Serie)",
-      "start": "2027-02-27",
-      "end": "2027-02-27",
+      "id": "879236",
+      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #07)",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
       "classes": [
-        "M10",
-        "W10"
+        "M12",
+        "M14",
+        "W12",
+        "W14"
       ],
       "city": "Werne",
-      "deadline": "2027-02-25"
+      "deadline": "2027-02-24"
     },
     {
       "id": "870274",
@@ -802,20 +838,6 @@
       "deadline": "2027-02-26"
     },
     {
-      "id": "879236",
-      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #07)",
-      "start": "2027-02-28",
-      "end": "2027-02-28",
-      "classes": [
-        "M12",
-        "M14",
-        "W12",
-        "W14"
-      ],
-      "city": "Werne",
-      "deadline": "2027-02-24"
-    },
-    {
       "id": "874832",
       "name": "4. Bad Driburger Junior Open 2027",
       "start": "2027-03-06",
@@ -829,6 +851,18 @@
       ],
       "city": "Bad Driburg",
       "deadline": "2027-03-02"
+    },
+    {
+      "id": "879237",
+      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #08)",
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "classes": [
+        "M16",
+        "W16"
+      ],
+      "city": "Werne",
+      "deadline": "2027-03-03"
     },
     {
       "id": "870275",
@@ -845,18 +879,6 @@
       ],
       "city": "Hagen",
       "deadline": "2027-03-02"
-    },
-    {
-      "id": "879237",
-      "name": "2. tennisfriend HEADHUNTER Winter Battle Series (Battle #08)",
-      "start": "2027-03-07",
-      "end": "2027-03-07",
-      "classes": [
-        "M16",
-        "W16"
-      ],
-      "city": "Werne",
-      "deadline": "2027-03-03"
     },
     {
       "id": "885964",
@@ -902,6 +924,17 @@
       "deadline": "2027-03-09"
     },
     {
+      "id": "894524",
+      "name": "Junior Indoor Cup I",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "classes": [
+        "M12"
+      ],
+      "city": "Dortmund",
+      "deadline": "2027-03-18"
+    },
+    {
       "id": "874833",
       "name": "6. Bad Driburger Junior Open 2027",
       "start": "2027-03-20",
@@ -913,22 +946,6 @@
         "W16"
       ],
       "city": "Bad Driburg",
-      "deadline": "2027-03-16"
-    },
-    {
-      "id": "870277",
-      "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
-      "start": "2027-03-21",
-      "end": "2027-03-21",
-      "classes": [
-        "M12",
-        "M14",
-        "M16",
-        "W12",
-        "W14",
-        "W16"
-      ],
-      "city": "Hagen",
       "deadline": "2027-03-16"
     },
     {
@@ -945,6 +962,22 @@
       ],
       "city": "Werne",
       "deadline": "2027-03-17"
+    },
+    {
+      "id": "870277",
+      "name": "Jugend Tages-LK-Turnier der Weber & Biereke Tennis Akademie",
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "classes": [
+        "M12",
+        "M14",
+        "M16",
+        "W12",
+        "W14",
+        "W16"
+      ],
+      "city": "Hagen",
+      "deadline": "2027-03-16"
     }
   ]
 }
